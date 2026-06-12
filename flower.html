@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>리갈 제라늄 - 소정이네 제라정원</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #F5E8EE;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 32px 16px 48px;
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+
+  .card {
+    background: #FDF6F9;
+    border: 2.5px solid #EBC3D6;
+    border-radius: 40px;
+    width: 100%;
+    max-width: 460px;
+    padding: 40px 36px 44px;
+    position: relative;
+  }
+
+  /* arrow pointer at bottom */
+  .card::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 0;
+    border-left: 30px solid transparent;
+    border-right: 30px solid transparent;
+    border-top: 52px solid #DB7093;
+    margin: 30px auto 0;
+  }
+
+  /* ── header ── */
+  .en-title {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #A57D8A;
+    margin-bottom: 10px;
+  }
+
+  .deco-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .deco-line span { flex:1; max-width:72px; height:1.5px; background:#D8AEBF; }
+  .deco-line em { font-style:normal; font-size:11px; color:#D8AEBF; }
+
+  .ko-title {
+    text-align: center;
+    font-size: 58px;
+    font-weight: 900;
+    color: #5F3E48;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    letter-spacing: -1px;
+  }
+
+  .subtitle {
+    text-align: center;
+    font-size: 16px;
+    color: #B6919E;
+    margin-bottom: 44px;
+  }
+
+  /* ── QR section ── */
+  .qr-section {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 44px;
+    position: relative;
+  }
+
+  .qr-box {
+    background: #fff;
+    border: 1.5px solid #E4C6D5;
+    border-radius: 20px;
+    padding: 14px;
+    flex-shrink: 0;
+  }
+  .qr-box img {
+    display: block;
+    width: 190px;
+    height: 190px;
+  }
+
+  .qr-dots {
+    position: absolute;
+    top: -10px;
+    left: 230px;
+    display: flex;
+    gap: 8px;
+  }
+  .qr-dots span {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #D2AABC;
+    display: block;
+  }
+
+  .qr-label {
+    padding-left: 28px;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.6;
+    color: #5F3E48;
+  }
+  .qr-label .heart {
+    color: #DB7093;
+  }
+
+  /* ── divider ── */
+  .divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 32px;
+  }
+  .divider-dot {
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: #DEBCCC;
+  }
+  .divider-flower {
+    font-size: 14px;
+    color: #D2A2B2;
+    padding: 0 6px;
+  }
+
+  /* ── care rows ── */
+  .care-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 20px 0;
+  }
+  .care-icon {
+    width: 52px; height: 52px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .care-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #4E3442;
+    margin-bottom: 6px;
+  }
+  .care-desc {
+    font-size: 15px;
+    color: #806672;
+    line-height: 1.65;
+  }
+
+  /* ── footer ── */
+  .footer {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #DB7093;
+    margin-top: 40px;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+
+  <div class="en-title">REGAL GERANIUM</div>
+  <div class="deco-line"><span></span><em>◆</em><span></span></div>
+  <div class="ko-title">리갈 제라늄</div>
+  <div class="subtitle">화려한 컬러, 우리 집의 작은 정원</div>
+
+  <div class="qr-section">
+    <div class="qr-dots">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="qr-box">
+      <img src="data:image/png;base64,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" alt="QR코드">
+    </div>
+    <div class="qr-label">
+      스캔하여<br>관리법을<br><span class="heart">확인해보세요 ♥</span>
+    </div>
+  </div>
+
+  <div class="divider">
+    <span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span>
+    <span class="divider-flower">✿</span>
+    <span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span><span class="divider-dot"></span>
+  </div>
+
+  
+        <div class="care-row" style="border-bottom: 1px solid #EAC8D8;">
+          <div class="care-icon" style="background:#FFCD50">햇</div>
+          <div class="care-text">
+            <div class="care-title">햇빛</div>
+            <div class="care-desc">하루 4~6시간 직사광선을 좋아해요. 햇살 가득한 창가 자리에 두세요.</div>
+          </div>
+        </div>
+
+        <div class="care-row" style="border-bottom: 1px solid #EAC8D8;">
+          <div class="care-icon" style="background:#64B9E1">물</div>
+          <div class="care-text">
+            <div class="care-title">물주기</div>
+            <div class="care-desc">겉흙이 마르면 듬뿍 주세요. 화분 받침에 물이 고이지 않게 해주세요.</div>
+          </div>
+        </div>
+
+        <div class="care-row" style="border-bottom: 1px solid #EAC8D8;">
+          <div class="care-icon" style="background:#D75F5F">온</div>
+          <div class="care-text">
+            <div class="care-title">온도</div>
+            <div class="care-desc">15~25°C에서 가장 건강하게 자라며, 겨울에는 5~15°C를 유지해주세요.</div>
+          </div>
+        </div>
+
+        <div class="care-row" style="border-bottom: 1px solid #EAC8D8;">
+          <div class="care-icon" style="background:#78C38C">풍</div>
+          <div class="care-text">
+            <div class="care-title">통풍</div>
+            <div class="care-desc">잎 사이로 바람이 잘 통하도록 자주 환기하고, 과도한 습기는 피해주세요.</div>
+          </div>
+        </div>
+
+        <div class="care-row" style="">
+          <div class="care-icon" style="background:#AF87D2">비</div>
+          <div class="care-text">
+            <div class="care-title">비료</div>
+            <div class="care-desc">성장기(봄~가을)에는 2주마다 비료를 주면 꽃이 더 풍성해져요.</div>
+          </div>
+        </div>
+
+  <div class="footer">소정이네 제라정원</div>
+
+</div>
+</body>
+</html>
